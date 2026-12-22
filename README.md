@@ -18,7 +18,7 @@ The 60 words come from the lab list (`Sample stimulus.csv`): twelve target conso
 4. Microphone permission.
 5. Instructions (normal speed; some words are not real Ewe words).
 6. **Sound check.** The participant reads one sentence, and the recording volume is set from it. The volume stays fixed for the whole study. It is lowered only if the participant starts to get too loud.
-7. Two practice sentences (xílí, fónó). The participant can listen to each and record it again.
+7. Two practice sentences (xílí, náká). The participant can listen to each and record it again.
 8. Part 1 (Normal), 60 sentences.
 9. Rest screen with the fast-speech instruction.
 10. Part 2 (Fast), 60 sentences.
@@ -59,10 +59,6 @@ Your own finished runs on the live link use up a number, so use the test link fo
   - WAV measures: `wav_peak_dbfs`, `wav_clipped_samples`, `wav_speech_level_dbfs`, `wav_noise_floor_dbfs`, `wav_snr_db`, `wav_sample_rate`.
   - Microphone: `mic_type`. The microphone's name is never saved, because it can contain a person's name.
 - File names are plain ASCII: the stimulus number, target letter(s) and vowel letter identify the word.
-
-## Still to settle (marked PLACEHOLDER in the code)
-
-- The practice and sound-check sentences (`stimuli.js`): sámá for the sound check, xílí and fónó for practice.
 
 ## Files
 

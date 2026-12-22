@@ -101,10 +101,12 @@ function makeItem(row) {
   };
 }
 
-// Practice and sound-check sentences. They are never saved and are not in
-// the study list. PLACEHOLDER: to be approved by the researcher.
-const CHECK_ITEM = makeItem([0, "s", "sámá", "", "", "", "", "a"]);
-const PRACTICE_ITEMS = [[0, "s", "xílí", "", "", "", "", "i"], [0, "s", "fónó", "", "", "", "", "o"]].map(makeItem);
+// Practice and sound-check sentences, chosen by the researcher (2026-12-21):
+// sáhá for the sound check, xílí and náká for practice, written with the same
+// high tones as the study words. They are never saved and are not in the list.
+const practiceItem = (word) => ({ num: 0, target: "", word: word, sentence: CARRIER(word) });
+const CHECK_ITEM = practiceItem("sáhá");
+const PRACTICE_ITEMS = ["xílí", "náká"].map(practiceItem);
 
 // ---------------------------------------------------------------- orders
 // A small seeded random generator, so any participant's order can be rebuilt

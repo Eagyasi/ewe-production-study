@@ -12,7 +12,7 @@ const TEXT = {
     "<b>Principal Investigator:</b> Anne Pycha, Ph.D., Department of Linguistics, UWM<br>" +
     "<b>Researcher:</b> Emmanuel Appiah Gyasi, Department of Linguistics, UWM, eagyasi@uwm.edu</p>" +
     "<h3>What you will do</h3>" +
-    "<p>You will answer two short questions about yourself (sex and age range). Then you will read short Ewe sentences aloud while your voice is recorded through your device's microphone. Please sit in a quiet place. The session takes about 30 minutes, and you may rest between parts.</p>" +
+    "<p>You will answer two short questions about yourself (sex and age range). Then you will read short Ewe sentences aloud while your voice is recorded through your device's microphone. Please sit in a quiet place. The session takes about 20 to 25 minutes, and you may rest between parts.</p>" +
     "<p>Your participation is completely voluntary. You do not have to take part if you do not want to.</p>" +
     "<h3>Risks</h3>" +
     "<p>Some possible risks are boredom and fatigue, as in ordinary daily activities. There are no other known risks.</p>" +
@@ -92,11 +92,11 @@ const TEXT = {
     "<p>Read each sentence aloud once, at your <b>normal, comfortable speed</b>.</p>" +
     "<p><b>Do not pause between words.</b></p>" +
     "<p><b>Please tap Done after each reading.</b></p>",
-  // PLACEHOLDER: use the same wording as the fast-rate instruction in the lab study.
+  // Fast-rate wording chosen by the researcher (2026-12-21).
   block_fast_html:
     "<p>Part {part} of {parts}.</p>" +
     "<p>You will now read the same sentences again, in a different order.</p>" +
-    "<p>This time, read each sentence <b>as fast as you can</b>, while still saying every word clearly.</p>" +
+    "<p>This time, read each sentence <b>faster than your normal speaking rate</b>, while still saying every word clearly.</p>" +
     "<p><b>Do not pause between words.</b></p>" +
     "<p><b>Please tap Done after each reading.</b></p>",
   rest_html: "<p>You have finished Part {done} of {parts}. Rest if you need to.</p>",
@@ -104,7 +104,7 @@ const TEXT = {
 
   // The reminder shown under every sentence.
   normal_hint: "Normal speed. Do not pause between words.",
-  fast_hint: "As fast as you can. Do not pause between words.",
+  fast_hint: "Faster than normal. Do not pause between words.",
   read_again: "Read it again",
   empty_html: "<p>We did not hear you.</p><p>Please read it again.</p>",
   empty_button: "Read it again",

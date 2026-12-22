@@ -1,6 +1,6 @@
 # Ewe production study (speech rate)
 
-Online recording task built with jsPsych, using the same interface and code as the Ewe nasal study (`ewe-speech-study`) and the Gurune production study. Participants read the 60 target words of the lab study, each in the carrier sentence **"Xlé ___ zí èvè"**, twice: **Part 1 (Normal)** at a normal, comfortable speed and **Part 2 (Fast)** as fast as they can. That is 120 recordings per participant.
+Online recording task built with jsPsych, using the same interface and code as the Ewe nasal study (`ewe-speech-study`) and the Gurune production study. Participants read the 60 target words of the lab study, each in the carrier sentence **"Xlé ___ zí èvè"**, twice: **Part 1 (Normal)** at a normal, comfortable speed and **Part 2 (Fast)** faster than their normal speaking rate, while still saying every word clearly. That is 120 recordings per participant.
 
 The 60 words come from the lab list (`Sample stimulus.csv`): twelve target consonants (b p gb kp g k t d s z ts dz) with the vowels i u a e o. The stimulus numbers are the lab study's numbers.
 
@@ -24,7 +24,7 @@ The 60 words come from the lab list (`Sample stimulus.csv`): twelve target conso
 10. Part 2 (Fast), 60 sentences.
 11. Saving, then the participant number.
 
-Under every sentence a reminder says "Normal speed" or "As fast as you can", and "Do not pause between words."
+Under every sentence a reminder says "Normal speed" or "Faster than normal", and "Do not pause between words."
 
 **Interruptions (phones).** A call, alarm or notification sound can take the sound away from the page. The recording in progress is ended at once, a screen says it was interrupted, the participant's tap on Continue restarts the sound, and the same sentence is read again. The interrupted reading is logged with `interrupted` = the reason and `kept` = false. The microphone page asks phone users to turn on Do Not Disturb.
 
@@ -62,7 +62,6 @@ Your own finished runs on the live link use up a number, so use the test link fo
 
 ## Still to settle (marked PLACEHOLDER in the code)
 
-- The fast-speech instruction (`block_fast_html` in `text.js`): use the lab study's wording.
 - The practice and sound-check sentences (`stimuli.js`): sámá for the sound check, xílí and fónó for practice.
 
 ## Files

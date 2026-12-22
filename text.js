@@ -62,11 +62,11 @@ const TEXT = {
   instructions_html:
     "<p>A sentence will appear on the screen.</p>" +
     "<p>Read it aloud once, in your normal voice and at your normal, comfortable speed.</p>" +
-    "<p>Each sentence contains a word that may be unfamiliar to you. Some of these words are not real Ewe words. Do not worry about what they mean. Read each one just as it is written. There are no right or wrong answers.</p>" +
+    "<p>Each sentence contains a word that may be unfamiliar to you. Some of these words are not real Ewe words. Do not worry about what they mean. Read each one just as it is written and naturally as you would in Ewe. There are no right or wrong answers.</p>" +
     "<p><b>Do not pause between words.</b></p>" +
     "<p>If you pause or make a mistake, tap <b>Read it again</b>.</p>" +
     "<p><b>Please tap Done after each reading.</b></p>" +
-    "<p>The study has two parts of 60 sentences each, with a rest in between.</p>",
+    "<p>The study has two parts of short sentences each, with a rest in between.</p>",
   instructions_button: "Continue",
 
   check_html:
